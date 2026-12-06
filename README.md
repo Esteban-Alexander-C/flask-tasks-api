@@ -35,9 +35,9 @@ INSTALACIÓN Y USO
 git clone https://github.com/Esteban-Alexander-C/flask-tasks-api.git 
 cd flask-tasks-api
 
-2. Crear entorno virtual:
+2. Crear un entorno virtual:
 
-python -m venv .venv
+py -3.14 -m venv .venv
 
 3. Activar entorno:
 
@@ -45,11 +45,13 @@ python -m venv .venv
 
 4. Instalar dependencias:
 
-pip install flask flask-sqlalchemy
+python -m pip install -r requirements.txt
 
 5. Ejectuar la aplicación:
 
 python run.py
+
+**Una vez iniciada la aplicación, la API estará disponible en http://127.0.0.1:5000.
 
 CONOCIMIENTOS APLICADOS
 
